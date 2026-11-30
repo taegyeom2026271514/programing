@@ -1,0 +1,22 @@
+{
+  "U01": {
+    "name": "공용 우산",
+    "category": "standard",
+    "stock": 2
+  },
+  "E01": {
+    "name": "보조배터리",
+    "category": "electronics",
+    "stock": 1
+  },
+  "E02": {
+    "name": "C타입 충전기",
+    "category": "electronics",
+    "stock": 0
+  },
+  "B01": {
+    "name": "파이썬 입문서",
+    "category": "book",
+    "stock": 2
+  }
+}
